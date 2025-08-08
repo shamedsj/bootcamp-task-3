@@ -1,0 +1,10 @@
+@font-face {
+    font-family: 'iran-sans';
+    src: url('IRANSansWeb.eot');
+    src: url('IRANSansWeb.eot#iefix') format('embedded-opentype'),
+         url('IRANSansWeb.woff') format('woff'),
+         url('IRANSansWeb.ttf') format('truetype'),
+         url('IRANSansWeb.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
